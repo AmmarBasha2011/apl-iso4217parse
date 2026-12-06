@@ -1,0 +1,20 @@
+{
+  "name": "iso4217parse",
+  "package": "iso4217parse",
+  "version": "1.0.0",
+  "title": "مكتبة iso4217parse — مكتبة iso4217parse للغة APL للغة APL",
+  "description": "مكتبة iso4217parse للغة APL. كلمات عربية للغة APL تلف حزمة iso4217parse.",
+  "entry": "iso4217parse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "iso4217parse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "iso4217parse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-iso4217parse"
+}
