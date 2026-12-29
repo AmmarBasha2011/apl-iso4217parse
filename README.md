@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة iso4217parse للغة APL
 
 مكتبة iso4217parse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `iso4217parse`.
